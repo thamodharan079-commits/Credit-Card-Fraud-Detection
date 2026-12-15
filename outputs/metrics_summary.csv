@@ -1,0 +1,4 @@
+model,precision,recall,f1_score,roc_auc,pr_auc,tn,fp,fn,tp
+Isolation Forest,0.2963,0.3265,0.3107,0.9535,0.1743,56788,76,66,32
+SMOTE + Logistic Regression,0.0566,0.9184,0.1066,0.9708,0.7249,55363,1501,8,90
+SMOTE + Random Forest,0.5092,0.8469,0.636,0.9803,0.8282,56784,80,15,83
